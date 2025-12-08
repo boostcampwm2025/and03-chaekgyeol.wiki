@@ -1,8 +1,0 @@
-## 💻and03
- 
-[🏠Home](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%F0%9F%8F%A0-Home)
-
-## 👤팀 문화
-
-[🤙그라운드 룰](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%F0%9F%A4%99%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-
