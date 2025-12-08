@@ -1,6 +1,6 @@
 ## 💻and03
  
-[🏠Home](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%F0%9F%8F%A0-Home)
+[🏠Home](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%F0%9F%8F%A0Home)
 
 ## 👤팀 문화
 
