@@ -2,7 +2,7 @@
 
 - [기획서]()
 - [기획 배경 흐름](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%F0%9F%93%9A-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
-- [디자인(피그마로 이동합니다).](https://www.figma.com/design/cIoAgsdKrpizI2ztBORK4P/and03?node-id=479-1703&t=HfAxHtUgPBxK6kvm-1)
+- [디자인(피그마로 이동합니다.)](https://www.figma.com/design/cIoAgsdKrpizI2ztBORK4P/and03?node-id=479-1703&t=HfAxHtUgPBxK6kvm-1)
 
 ## 👤팀 문화
 
