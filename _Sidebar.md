@@ -14,4 +14,4 @@
 ## ✍️진행 과정
 
 - [기술 검토 - 책 검색 API](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0-%E2%80%90-%EC%B1%85-%EA%B2%80%EC%83%89-API)
-- [기술 검토 - OCR]
+- [기술 검토 - OCR](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0-%E2%80%90-OCR)
