@@ -7,7 +7,7 @@
 ## 👤팀 문화
 
 - [그라운드 룰](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [Git 컨벤션]()
+- [Git 컨벤션](https://github.com/boostcampwm2025/and03-boostcamp/wiki/Git-%EA%B7%9C%EC%B9%99)
 - [목표](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EB%AA%A9%ED%91%9C)
 - [주간 일정](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95)
 
