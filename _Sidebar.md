@@ -1,7 +1,7 @@
 ## 📑프로젝트 소개
 
 - [기획서](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [기획 배경 흐름](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
+- [기획 배경 흐름](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%B0%EA%B2%BD-%ED%9D%90%EB%A6%84)
 - [디자인(피그마로 이동합니다.)](https://www.figma.com/design/cIoAgsdKrpizI2ztBORK4P/and03?node-id=479-1703&t=HfAxHtUgPBxK6kvm-1)
 
 ## 👤팀 문화
