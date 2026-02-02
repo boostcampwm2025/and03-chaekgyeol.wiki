@@ -11,7 +11,6 @@
 - [그라운드 룰](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [Git 컨벤션](https://github.com/boostcampwm2025/and03-boostcamp/wiki/Git-%EA%B7%9C%EC%B9%99)
 - [**문서 템플릿 - 문서 작성 전 참고**](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EB%AC%B8%EC%84%9C-%ED%85%9C%ED%94%8C%EB%A6%BF)
-<br>
 
 ## ⚙️기술 검토
 
