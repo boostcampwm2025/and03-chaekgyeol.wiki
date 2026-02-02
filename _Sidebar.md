@@ -18,7 +18,9 @@
 
 ## ✍️진행 과정
 
+- [캔버스 메모에서 사용할 그래프 자료구조 설계](https://github.com/boostcampwm2025/and03-Chaekgyeol/wiki/%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95-%E2%80%90-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%A9%94%EB%AA%A8-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84)
 - [캔버스 화면에서의 구절 아이템 추가](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95-%E2%80%90-%EC%BA%94%EB%B2%84%EC%8A%A4-%ED%99%94%EB%A9%B4%EC%97%90%EC%84%9C%EC%9D%98-%EA%B5%AC%EC%A0%88-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%B6%94%EA%B0%80)
+
 
 ## 🔧트러블슈팅
 
