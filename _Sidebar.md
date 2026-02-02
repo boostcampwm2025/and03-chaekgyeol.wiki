@@ -15,3 +15,4 @@
 
 - [기술 검토 - 책 검색 API](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0-%E2%80%90-%EC%B1%85-%EA%B2%80%EC%83%89-API)
 - [기술 검토 - OCR](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0-%E2%80%90-OCR)
+- [트러블슈팅 - 책 저장 기능 구현 중 발생한 문제](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%EC%B1%85-%EC%A0%80%EC%9E%A5-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
