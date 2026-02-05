@@ -10,7 +10,7 @@
 
 ## ✍️진행 과정
 
-- [캔버스 메모 화면에서 사용할 그래프 자료구조 알아보기](https://github.com/boostcampwm2025/and03-Chaekgyeol/wiki/%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95-%E2%80%90-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%A9%94%EB%AA%A8-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84)
+- [캔버스 메모 화면에서 사용할<br>그래프 자료구조 알아보기](https://github.com/boostcampwm2025/and03-Chaekgyeol/wiki/%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95-%E2%80%90-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%A9%94%EB%AA%A8-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84)
 - [도메인 레이어 & 팩토리](https://github.com/boostcampwm2025/and03-Chaekgyeol/wiki/%EC%A7%84%ED%96%89%EA%B3%BC%EC%A0%95-%E2%80%90-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A0%88%EC%9D%B4%EC%96%B4-&-%ED%8C%A9%ED%86%A0%EB%A6%AC)
 - [캔버스 화면 UI 구현](https://github.com/boostcampwm2025/and03-Chaekgyeol/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%E2%80%90-Canvas-Memo-%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84)
 - [캔버스 메모 화면에서의 아이템 추가](https://github.com/boostcampwm2025/and03-chaekgyeol/wiki/%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95-%E2%80%90-%EC%BA%94%EB%B2%84%EC%8A%A4-%ED%99%94%EB%A9%B4%EC%97%90%EC%84%9C%EC%9D%98-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%B6%94%EA%B0%80)
@@ -21,7 +21,7 @@
 
 - [책 저장 기능 구현 중 발생한 문제](https://github.com/boostcampwm2025/and03-boostcamp/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%EC%B1%85-%EC%A0%80%EC%9E%A5-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
 - [핀치 줌 기능 구현 중 발생한 문제](https://github.com/boostcampwm2025/and03-chaekgyeol/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%ED%95%80%EC%B9%98-%EC%A4%8C-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
-- [캔버스 메모 화면에서의 아이템 삭제 기능 구현 중 발생한 문제](https://github.com/boostcampwm2025/and03-chaekgyeol/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%A9%94%EB%AA%A8-%ED%99%94%EB%A9%B4%EC%97%90%EC%84%9C%EC%9D%98-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
+- [캔버스 메모 화면에서의<br>아이템 삭제 기능 구현 중 발생한 문제](https://github.com/boostcampwm2025/and03-chaekgyeol/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%E2%80%90-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%A9%94%EB%AA%A8-%ED%99%94%EB%A9%B4%EC%97%90%EC%84%9C%EC%9D%98-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
 
 ## 🤝팀 문화
 
